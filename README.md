@@ -71,4 +71,5 @@ Tehdyt tehtävät:
 - tehtävä 1 : 2 p
 - tehtävä 2 : 3 p
 - tehtävä 3 : 7 p 
+
 **yhteensä 12p**

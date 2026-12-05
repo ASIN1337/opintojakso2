@@ -7,7 +7,8 @@ searchForm.addEventListener("submit", async function (evt) {
     const code = document.querySelector("input[name=q]").value;
     try {
         const response = await fetch(`https://api.tvmaze.com/search/shows?q=${code}`);
-        const jsonData = await response.json();
+        const yleinenData = await response.json();
+        const jsonData = yleinenData[0].show;
         console.log(jsonData);
     } catch(error) {
         console.log(error.message);

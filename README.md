@@ -59,10 +59,16 @@ Tehtävä 4 koitin pitkään laittaa for(var i = 0; i < students.length; i++) ja
 Tehdyt tehtävät:
 - tehtävä 2 : 10 p
 
-**yhteensä 10**
+**yhteensä 10p**
 
 -----------------
 
 ### js-moduuli 5
 
 [Linkki JS-Moduulin 5 kansiooni users.metropolia.fi-palvelussa](https://users.metropolia.fi/~phirasip/moduuli5/)
+
+Tehdyt tehtävät:
+- tehtävä 1 : 2 p
+- tehtävä 2 : 3 p
+- tehtävä 3 : 7 p 
+**yhteensä 12p**
